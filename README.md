@@ -23,7 +23,7 @@ A ideia central é **pegar problemas que encontro no meu dia a dia com engenhari
 
 ## Projeto atual (em produção no dia a dia)
 
-Hoje eu estou desenvolvendo o **Obra Transparente**. Hoje ele já esta no ar pelo site **www.obratransparente.eng.br**. 
+Hoje eu estou desenvolvendo o **Obra Transparente**, que já esta no ar pelo site **www.obratransparente.eng.br**. 
 Ela está evoluindo continuamente com base no que acontece no campo: novas necessidades, ajustes finos e melhorias que realmente fazem diferença na operação.
 
 ---
